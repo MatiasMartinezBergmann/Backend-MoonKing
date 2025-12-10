@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "botones",
+  "info": {
+    "singularName": "botone",
+    "pluralName": "botones",
+    "displayName": "botone"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    }
+  }
+}

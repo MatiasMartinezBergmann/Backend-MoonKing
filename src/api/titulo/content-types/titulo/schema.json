@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "titulos",
+  "info": {
+    "singularName": "titulo",
+    "pluralName": "titulos",
+    "displayName": "titulo"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titulos": {
+      "type": "string"
+    }
+  }
+}

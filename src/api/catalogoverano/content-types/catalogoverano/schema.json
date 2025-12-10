@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "catalogoveranos",
+  "info": {
+    "singularName": "catalogoverano",
+    "pluralName": "catalogoveranos",
+    "displayName": "catalogoverano"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nombreverano": {
+      "type": "string"
+    },
+    "precioverano": {
+      "type": "string"
+    },
+    "descripcionverano": {
+      "type": "text"
+    },
+    "imagenverano": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "slug": {
+      "type": "string"
+    }
+  }
+}
